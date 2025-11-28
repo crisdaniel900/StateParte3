@@ -1,0 +1,7 @@
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\bin\Debug\MaquinaRefrescosEstadoOriginal.exe.config
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\bin\Debug\MaquinaRefrescosEstadoOriginal.exe
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\bin\Debug\MaquinaRefrescosEstadoOriginal.pdb
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\obj\Debug\MaquinaRefrescosEstadoOriginal.csproj.AssemblyReference.cache
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\obj\Debug\MaquinaRefrescosEstadoOriginal.csproj.CoreCompileInputs.cache
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\obj\Debug\MaquinaRefrescosEstadoOriginal.exe
+C:\Users\luigu\Source\Repos\StatePractica\MaquinaRefrescosEstadoOriginal\obj\Debug\MaquinaRefrescosEstadoOriginal.pdb

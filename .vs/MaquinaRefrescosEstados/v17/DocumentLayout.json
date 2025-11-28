@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luigu\\source\\repos\\StatePractica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18B50C23-658C-4A16-A00B-B9313E5E5B89}|MaquinaRefrescosEstadoOriginal\\MaquinaRefrescosEstadoOriginal.csproj|c:\\users\\luigu\\source\\repos\\statepractica\\maquinarefrescosestadooriginal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18B50C23-658C-4A16-A00B-B9313E5E5B89}|MaquinaRefrescosEstadoOriginal\\MaquinaRefrescosEstadoOriginal.csproj|solutionrelative:maquinarefrescosestadooriginal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\maquinarefrescos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\maquinarefrescos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\iestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\iestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\estadosinstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\estadosinstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\estadosinmoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\estadosinmoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\estadoseleccionhecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\estadoseleccionhecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|c:\\users\\luigu\\source\\repos\\statepractica\\maquinarefrescosestados\\estadoofertasespeciales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\estadoofertasespeciales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|C:\\Users\\luigu\\source\\repos\\StatePractica\\maquinarefrescosestados\\estadoconmoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C02641CC-7ABA-4820-ACBF-2479AFA31C45}|MaquinaRefrescosEstados\\MaquinaRefrescosEstados.csproj|solutionrelative:maquinarefrescosestados\\estadoconmoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EstadoOfertasEspeciales.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoOfertasEspeciales.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\EstadoOfertasEspeciales.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoOfertasEspeciales.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\EstadoOfertasEspeciales.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAADQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:29:50.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EstadoSeleccionHecha.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoSeleccionHecha.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\EstadoSeleccionHecha.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoSeleccionHecha.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\EstadoSeleccionHecha.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwCoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T01:37:53.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EstadoConMoneda.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoConMoneda.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\EstadoConMoneda.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoConMoneda.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\EstadoConMoneda.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAgwCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T01:37:29.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstadoSinMoneda.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoSinMoneda.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\EstadoSinMoneda.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoSinMoneda.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\EstadoSinMoneda.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAAAE0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T01:37:09.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EstadoSinStock.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoSinStock.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\EstadoSinStock.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\EstadoSinStock.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\EstadoSinStock.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T01:36:37.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEstado.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\IEstado.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\IEstado.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\IEstado.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\IEstado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:50:03.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MaquinaRefrescos.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\MaquinaRefrescos.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\MaquinaRefrescos.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\MaquinaRefrescos.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\MaquinaRefrescos.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAzwCYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:49:20.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstadoOriginal\\Program.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstadoOriginal\\Program.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstadoOriginal\\Program.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstadoOriginal\\Program.cs",
+              "ViewState": "AQIAAAABAAAAAAAAAAAwwAUBAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:47:21.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\Program.cs",
+              "RelativeDocumentMoniker": "MaquinaRefrescosEstados\\Program.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\StatePractica\\MaquinaRefrescosEstados\\Program.cs",
+              "RelativeToolTip": "MaquinaRefrescosEstados\\Program.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAwwCkAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:29:26.327Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

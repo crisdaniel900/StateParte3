@@ -1,0 +1,14 @@
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.csproj.AssemblyReference.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.csproj.CoreCompileInputs.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\bin\Debug\MaquinaRefrescosEstados.exe.config
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\bin\Debug\MaquinaRefrescosEstados.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\bin\Debug\MaquinaRefrescosEstados.pdb
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MaquinaRefrescosEstados\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.pdb
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\bin\Debug\MaquinaRefrescosEstados.exe.config
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\bin\Debug\MaquinaRefrescosEstados.exe
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\bin\Debug\MaquinaRefrescosEstados.pdb
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.csproj.AssemblyReference.cache
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.csproj.CoreCompileInputs.cache
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.exe
+C:\Users\luigu\source\repos\StatePractica\MaquinaRefrescosEstados\obj\Debug\MaquinaRefrescosEstados.pdb

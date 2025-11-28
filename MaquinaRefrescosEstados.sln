@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaquinaRefrescosEstados", "MaquinaRefrescosEstados\MaquinaRefrescosEstados.csproj", "{C02641CC-7ABA-4820-ACBF-2479AFA31C45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaquinaRefrescosEstadoOriginal", "MaquinaRefrescosEstadoOriginal\MaquinaRefrescosEstadoOriginal.csproj", "{18B50C23-658C-4A16-A00B-B9313E5E5B89}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C02641CC-7ABA-4820-ACBF-2479AFA31C45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C02641CC-7ABA-4820-ACBF-2479AFA31C45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C02641CC-7ABA-4820-ACBF-2479AFA31C45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C02641CC-7ABA-4820-ACBF-2479AFA31C45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18B50C23-658C-4A16-A00B-B9313E5E5B89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18B50C23-658C-4A16-A00B-B9313E5E5B89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18B50C23-658C-4A16-A00B-B9313E5E5B89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18B50C23-658C-4A16-A00B-B9313E5E5B89}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C5D185DE-81E9-452D-A8D9-8571929D87DA}
+	EndGlobalSection
+EndGlobal
